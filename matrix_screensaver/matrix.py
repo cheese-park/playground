@@ -39,8 +39,8 @@ def main():
                                 # Bright head
                                 sys.stdout.write(f"\033[37m{char}\033[0m")
                             else:
-                                # Green tail
-                                sys.stdout.write(f"\033[32m{char}\033[0m")
+                                # Red tail
+                                sys.stdout.write(f"\033[31m{char}\033[0m")
 
                     drops[i] += 1
                     if drops[i] >= height:
